@@ -1,16 +1,42 @@
-## Hi there 👋
+<p align="center">$\color{#8C2929}{PONYTOWN'S​ VIKTOR​ (ARCANE)​ AND ​MACHINE​ HERALD ​(LEAGUE​ OF ​LEGENDS) ← TY ​NOMINATIONS!}$</p>
 
-<!--
-**GeppettosPuppet/GeppettosPuppet** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center"><img width="540" height="485" alt="1039c4b2-a11e-4707-a1d6-6dd23a5cf80b" src="https://github.com/user-attachments/assets/f94ab8a0-4f18-45af-b2f3-d190fad844d9" /></p>
 
-Here are some ideas to get you started:
+<p align="center">$\color{#34C1B1}{``You,​ puppet, ​who dreams of new life.``}$</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+
+<div align="center">
+
+<table>
+<tr>
+<td>
+<br>
+
+<p align="center">$\color{#B9A57A}{​Call ​me ​Viktor ​and ​use​ He/Him ​exclusively.​ 18 ​years​ old.​ Profile for cosplay purpose only.}$</p>
+
+<p align="center">$\color{#B9A57A}{My ​main​ has ​all ​the​ needed ​information ​about​ me. ​I ​would ​prefer ​if ​you ​go ​there ​before ​interacting.}$</p>
+
+<p align="center">$\color{#EFEFF0}{ ━━━━━━･❪ 🎕 ❫ ･━━━━━━ }$</p>
+
+<br>
+</td>
+</tr>
+</table>
+
+</div>
+
+
+<p align="center">$\color{#982927}{FOR ​MY ​LIES OF P ​COSPLAYS ​𖥔 ​@KayleighJudas - ​MAIN ​@beautifulbydesign ​- ​FOLLOW}$</p>
+
+__________________________________________________________________________________________
+<br>
+<p align="center">𖥔 OTHER ACCOUNTS: 𖥔</p>
+<p align="center"> ━━━━━━･❪ Main & Follow Account ❫ ･━━━━━━ </p>
+
+<div align="center">
+  <a href="https://github.com/KayleighJudas">♡ Main Account: @KayleighJudas</a>
+</div>
+<div align="center">
+  <a href="https://github.com/beautifulbydesign">♡ Follow Account: @beautifulbydesign</a>
+</div>
+<br>
