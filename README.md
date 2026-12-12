@@ -12,7 +12,7 @@
 <td>
 <br>
 
-<p align="center">$\color{#B9A57A}{​Call ​me ​Viktor ​and ​use​ He/Him ​exclusively.​ 18 ​years​ old.​ Profile for cosplay purpose only.}$</p>
+<p align="center">$\color{#B9A57A}{​Call ​me ​Viktor ​and ​use​ He/Him ​exclusively.​ 18 ​years​ old.​ Profile​ for ​cosplay​ purpose​ only.}$</p>
 
 <p align="center">$\color{#B9A57A}{My ​main​ has ​all ​the​ needed ​information ​about​ me. ​I ​would ​prefer ​if ​you ​go ​there ​before ​interacting.}$</p>
 
